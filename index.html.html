@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music & Stress Research Project</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Poppins',sans-serif;
+background:#0f172a;
+color:#e5e7eb;
+transition:0.3s;
+}
+
+.light{
+background:#f4f6fb;
+color:#111827;
+}
+
+header{
+background:linear-gradient(135deg,#6366f1,#22c55e);
+padding:90px 20px;
+text-align:center;
+}
+
+header h1{
+margin:0;
+font-size:44px;
+}
+
+header p{
+font-size:18px;
+opacity:0.9;
+}
+
+nav{
+background:#020617;
+padding:16px;
+position:sticky;
+top:0;
+z-index:100;
+text-align:center;
+}
+
+nav a{
+color:#e5e7eb;
+margin:0 16px;
+text-decoration:none;
+font-size:16px;
+}
+
+nav a:hover{
+color:#22c55e;
+}
+
+.toggle{
+position:absolute;
+right:20px;
+top:10px;
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+}
+
+.section{
+margin-bottom:80px;
+}
+
+.section h2{
+margin-bottom:20px;
+font-size:32px;
+color:#22c55e;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:22px;
+}
+
+.card{
+background:#020617;
+border-radius:14px;
+padding:26px;
+box-shadow:0 10px 30px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.light .card{
+background:white;
+}
+
+.card:hover{
+transform:translateY(-6px) scale(1.02);
+}
+
+.playlist{
+background:#111827;
+padding:14px;
+border-radius:10px;
+margin-top:12px;
+}
+
+.light .playlist{
+background:#f1f5f9;
+}
+
+button{
+margin-top:16px;
+padding:10px 16px;
+border:none;
+border-radius:8px;
+background:#22c55e;
+color:#020617;
+font-weight:bold;
+cursor:pointer;
+}
+
+button:hover{
+background:#4ade80;
+}
+
+.hero-img{
+width:220px;
+border-radius:14px;
+margin-top:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.video{
+margin-top:15px;
+border-radius:12px;
+overflow:hidden;
+}
+
+.quote{
+margin-top:20px;
+padding:15px;
+border-left:4px solid #22c55e;
+background:#020617;
+font-style:italic;
+}
+
+.light .quote{
+background:#e5e7eb;
+}
+
+.author{
+text-align:center;
+max-width:650px;
+margin:auto;
+}
+
+footer{
+background:#020617;
+text-align:center;
+padding:30px;
+margin-top:40px;
+font-size:14px;
+}
+
+.light footer{
+background:#e5e7eb;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Music & Stress</h1>
+<p>Research project about how music helps teenagers deal with academic stress</p>
+
+<img class="hero-img" src="./yeat2.jpg" alt="Yeat">
+
+<div style="max-width:700px;margin:20px auto 0 auto;font-size:14px;opacity:0.9;">
+<p>
+I also want to mention one artist who personally inspires me — the rapper Yeat. He is one of my favorite musicians and I listen to his tracks very often. His music has a strong energy and unique sound that helps me stay motivated while studying or working on tasks.
+</p>
+
+<p>
+For me, Yeat's music represents confidence, creativity and individuality. When I need motivation or focus, his songs help me get into the right mindset. That is why I decided to include music in this research project — because artists like Yeat show how powerful music can be for mood, motivation and productivity.
+</p>
+
+<p>
+In my opinion Yeat is one of the most interesting modern rap artists, and for many fans he is already considered a "GOAT" (Greatest of All Time). Even though everyone has different music tastes, his influence shows how strongly music can affect people's emotions and motivation.
+</p>
+</div>
+
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#survey">Survey</a>
+<a href="#playlists">Playlists</a>
+<a href="#tips">Recommendations</a>
+<a href="#author">Author</a>
+<button class="toggle" onclick="toggleTheme()">Theme</button>
+</nav>
+
+<div class="container">
+
+<section id="about" class="section">
+<h2>About the Project</h2>
+
+<p>
+In modern society many teenagers experience stress caused by academic workload, exams, homework and constant pressure to achieve good results. School requires concentration, responsibility and discipline. Because of this many students experience emotional tension and fatigue.
+</p>
+
+<p>
+Music can play an important role in helping people regulate emotions. Listening to music can reduce anxiety, improve mood and increase motivation during studying. Many students already use music while doing homework or relaxing after school.
+</p>
+
+<p>
+However, discipline and self‑organization are also extremely important in education. Music can support productivity, but long‑term success depends on focus, habits and consistent work.
+</p>
+
+<div class="quote">
+"We are what we repeatedly do. Excellence, then, is not an act, but a habit." — Aristotle
+</div>
+
+<div class="quote">
+"Discipline is the bridge between goals and accomplishment." — Jim Rohn
+</div>
+
+<p>
+These ideas show that motivation alone is not enough. Discipline and structured work are necessary for achieving academic success. Music can act as a helpful tool that improves focus and emotional balance during this process.
+</p>
+
+</section>
+
+<section id="survey" class="section">
+<h2>Survey Results</h2>
+
+<p>
+A small survey was conducted among students aged around 16. The goal was to understand whether music helps them deal with stress and maintain concentration while studying.
+</p>
+
+<canvas id="chart" height="120"></canvas>
+
+<div class="cards" style="margin-top:30px">
+
+<div class="card">
+<h3>Academic Stress</h3>
+<p>
+Most students reported that they often experience stress during exam periods or when many assignments must be completed in a short time.
+</p>
+</div>
+
+<div class="card">
+<h3>Music Habits</h3>
+<p>
+More than 80% of the surveyed students said they listen to music while studying or resting after school.
+</p>
+</div>
+
+<div class="card">
+<h3>Positive Effect</h3>
+<p>
+The majority of participants believe that music improves mood and helps them concentrate better.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="playlists" class="section">
+<h2>Project Playlists</h2>
+
+<p>
+Based on the research results several playlists were selected that can be useful for different situations: studying, motivation and relaxation.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<h3>Study Playlist</h3>
+<div class="playlist">
+Calm background music for concentration during studying.
+</div>
+
+<a href="https://www.youtube.com/watch?v=jfKfPfyJRdk" target="_blank">
+<img src="https://img.youtube.com/vi/jfKfPfyJRdk/hqdefault.jpg" width="100%">
+</a>
+
+</div>
+
+<div class="card">
+<h3>Motivation Playlist</h3>
+<div class="playlist">
+Energetic music that increases motivation and productivity.
+</div>
+
+<a href="https://www.youtube.com/watch?v=ZXsQAXx_ao0" target="_blank">
+<img src="https://img.youtube.com/vi/ZXsQAXx_ao0/hqdefault.jpg" width="100%">
+</a>
+
+</div>
+
+<div class="card">
+<h3>Relax Playlist</h3>
+<div class="playlist">
+Music that helps reduce stress after a school day.
+</div>
+
+<a href="https://www.youtube.com/watch?v=lFcSrYw-ARY" target="_blank">
+<img src="https://img.youtube.com/vi/lFcSrYw-ARY/hqdefault.jpg" width="100%">
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="tips" class="section">
+<h2>Recommendations</h2>
+
+<p>
+Based on the theoretical analysis and the survey results several practical recommendations can be made for students.
+</p>
+
+<div class="cards">
+
+<div class="card">
+<p>Use calm background music during homework to improve concentration.</p>
+</div>
+
+<div class="card">
+<p>Listen to energetic music before studying to increase motivation.</p>
+</div>
+
+<div class="card">
+<p>After school relaxing music helps reduce stress and restore emotional balance.</p>
+</div>
+
+<div class="card">
+<p>Create personal playlists for studying, motivation and relaxation.</p>
+</div>
+
+<div class="card">
+<p>Combine music with discipline, time management and regular study habits.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="author" class="section">
+<h2>About the Author</h2>
+
+<div class="author">
+<p>
+This website was created as part of a school research project dedicated to studying how music affects the stress levels of teenagers. The project combines theoretical research, a student survey and the creation of practical playlists.
+</p>
+
+<p>
+The main goal of the research is to show that music can be a useful tool for emotional regulation, motivation and concentration in everyday academic life.
+</p>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+<p>School Research Project • Music and Stress • 2026</p>
+</footer>
+
+<script>
+
+function toggleTheme(){
+ document.body.classList.toggle("light")
+}
+
+const ctx=document.getElementById('chart')
+
+new Chart(ctx,{
+ type:'bar',
+ data:{
+ labels:['Feel school stress','Listen to music while studying','Music helps relax'],
+ datasets:[{
+ label:'Students (%)',
+ data:[75,85,80]
+ }]
+ },
+ options:{
+ plugins:{
+ legend:{display:false},
+ datalabels:{
+ color:'#ffffff',
+ anchor:'end',
+ align:'top',
+ font:{weight:'bold'}
+ }
+ }
+ },
+ plugins:[ChartDataLabels]
+})
+
+</script>
+
+</body>
+</html>
+
